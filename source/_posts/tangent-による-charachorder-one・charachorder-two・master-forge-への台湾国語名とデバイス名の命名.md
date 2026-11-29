@@ -11,10 +11,10 @@ alias:
   - /2026/11/29/tangent-による-charachorder-one・charachorder-two・master-forge-への台湾国語名とデバイス名の命名/
   - /2026/11/30/tangent-による-charachorder-one・charachorder-two・master-forge-への台湾国語名とデバイス名の命名/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-giving-chinese-names-and-device-names-to-charachorder-one-charachorder-two-and-master-forge/
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-為-charachorder-one、charachorder-two-和-master-forge-取名字/
 hackMDUrl: https://hackmd.io/@andy23512/S1pWPedyXl

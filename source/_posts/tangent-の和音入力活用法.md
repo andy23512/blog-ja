@@ -11,10 +11,10 @@ alias:
   - /2026/11/29/tangent-の和音入力活用法/
   - /2026/11/30/tangent-の和音入力活用法/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-usages-of-chording/
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-的和弦用法/
 hackMDUrl: https://hackmd.io/@andy23512/rJ_mZJOkXl

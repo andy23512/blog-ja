@@ -11,10 +11,10 @@ alias:
   - /2026/11/29/cc-extensions-タイピングサイト上に-charachorder-入力デバイスのレイアウトを表示する非公式拡張機能/
   - /2026/11/30/cc-extensions-タイピングサイト上に-charachorder-入力デバイスのレイアウトを表示する非公式拡張機能/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/cc-extensions-unofficial-extensions-that-display-the-layout-of-charachorder-input-devices-on-typing-websites/
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/cc-extensions-能使打字網站顯示-charachorder-輸入裝置的鍵盤佈局的非官方瀏覽器擴充套件們/
 hackMDUrl: https://hackmd.io/@andy23512/rkWj3l_y7l

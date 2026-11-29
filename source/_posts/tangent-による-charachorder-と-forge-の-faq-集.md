@@ -11,10 +11,10 @@ alias:
   - /2026/11/29/tangent-による-charachorder-と-forge-の-faq-集/
   - /2026/11/30/tangent-による-charachorder-と-forge-の-faq-集/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-collection-of-charachorder-and-forge-faq/
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-的-charachorder-和-forge-常見問答收集/
 hackMDUrl: https://hackmd.io/@andy23512/ryh8v4OJXe

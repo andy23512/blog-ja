@@ -11,10 +11,10 @@ alias:
   - /2026/11/29/tangent-による非公式-charachorder・forge-習得状況統計/
   - /2026/11/30/tangent-による非公式-charachorder・forge-習得状況統計/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-unofficial-charachorder-and-forge-learning-progress-statistic/
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-的非官方-charachorder-和-forge-學習進度統計/
 hackMDUrl: https://hackmd.io/@andy23512/H1qf5B_1Qx

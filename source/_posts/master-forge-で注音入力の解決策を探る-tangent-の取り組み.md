@@ -11,10 +11,10 @@ alias:
   - /2026/11/29/master-forge-で注音入力の解決策を探る-tangent-の取り組み/
   - /2026/11/30/master-forge-で注音入力の解決策を探る-tangent-の取り組み/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-progress-for-finding-a-bopomofo-solution-on-master-forge/
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-尋找在-master-forge-上的注音輸入方式的歷程/
 hackMDUrl: https://hackmd.io/@andy23512/SkATFRPJ7e

@@ -11,10 +11,10 @@ alias:
   - /2026/11/29/tangent-による-charachorder-デバイスのスリープ復帰問題に関する情報まとめ/
   - /2026/11/30/tangent-による-charachorder-デバイスのスリープ復帰問題に関する情報まとめ/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-collection-for-the-information-about-the-waking-problem-of-charachorder-devices/
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-的-charachorder-裝置喚醒問題相關資訊收集/
 hackMDUrl: https://hackmd.io/@andy23512/By-u-BuJXx

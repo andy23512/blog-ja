@@ -11,10 +11,10 @@ alias:
   - /2026/11/29/tangent-による-charachorder-one-と-charachorder-two-のキーキャップのレビュー/
   - /2026/11/30/tangent-による-charachorder-one-と-charachorder-two-のキーキャップのレビュー/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-review-to-key-caps-of-charachorder-one-and-charachorder-two/
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-對-charachorder-one-和-charachorder-two-的鍵帽的評價/
 hackMDUrl: https://hackmd.io/@andy23512/ryV_r3wymg

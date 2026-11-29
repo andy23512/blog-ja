@@ -11,10 +11,10 @@ alias:
   - /2026/11/29/tanchord-code-tc-code-charachorder-デバイス向けの非公式・実験的な和音ライブラリエディタ/
   - /2026/11/30/tanchord-code-tc-code-charachorder-デバイス向けの非公式・実験的な和音ライブラリエディタ/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tanchord-code-tc-code-an-unofficial-experimental-code-editor-for-the-chord-library-of-charachorder-device/
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tanchord-code-tc-code-非官方的、實驗性的-charachorder-和弦庫代碼編輯器/
 hackMDUrl: https://hackmd.io/@andy23512/SyIAe-OkQx

@@ -11,10 +11,10 @@ alias:
   - /2026/11/29/charachorder-one・charachorder-two・master-forge-における-tangent-の最新レイアウト/
   - /2026/11/30/charachorder-one・charachorder-two・master-forge-における-tangent-の最新レイアウト/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-latest-layout-on-charachorder-one-charachorder-two-and-master-forge/
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-在-charachorder-one、charachorder-two-和-master-forge-上的最新佈局/
 hackMDUrl: https://hackmd.io/@andy23512/SkMuJ1OJme

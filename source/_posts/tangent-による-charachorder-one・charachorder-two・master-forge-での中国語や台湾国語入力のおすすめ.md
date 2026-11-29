@@ -11,10 +11,10 @@ alias:
   - /2026/11/29/tangent-による-charachorder-one・charachorder-two・master-forge-での中国語や台湾国語入力のおすすめ/
   - /2026/11/30/tangent-による-charachorder-one・charachorder-two・master-forge-での中国語や台湾国語入力のおすすめ/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-suggestions-for-typing-chinese-on-charachorder-one-charachorder-two-and-master-forge/
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-對在-charachorder-one、charachorder-two-或-master-forge-上打中文的建議/
 hackMDUrl: https://hackmd.io/@andy23512/r1fi9W_JQe

@@ -11,10 +11,10 @@ alias:
   - /2026/11/28/tangent-による-charachorder-one-のレビュー/
   - /2026/11/29/tangent-による-charachorder-one-のレビュー/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-review-to-charachorder-one/
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-對-charachorder-one-的評價/
 hackMDUrl: https://hackmd.io/@andy23512/rJV96xw1Qe
