@@ -39,7 +39,7 @@
     "hexo-theme-landscape": "^1.0.0",
     "hexo-theme-next": "^8.26.0",
     "marked-footnote": "^1.4.0",
-    "puppeteer": "25.16.0"
+    "puppeteer": "25.19.0"
   },
   "devDependencies": {
     "@types/node": "25.2.1",
