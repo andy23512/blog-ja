@@ -1594,10 +1594,10 @@ hexo-renderer-stylus@^3.0.1:
     nib "^1.2.0"
     stylus "^0.62.0"
 
-hexo-seo-submit@^1.8.0:
-  version "1.8.0"
-  resolved "https://registry.yarnpkg.com/hexo-seo-submit/-/hexo-seo-submit-1.8.0.tgz#6bb0e525ebf0325b40eb642e00782d5b7a1be682"
-  integrity sha512-QSAlEKH4CITVtTRtAJ19YavkrhYl4K1FMhj4zTR392kfOQwmOIIJ88WFQVReRTzQnpn7ESkypPLPVSfItJfgTg==
+hexo-seo-submit@^1.8.1:
+  version "1.8.1"
+  resolved "https://registry.yarnpkg.com/hexo-seo-submit/-/hexo-seo-submit-1.8.1.tgz#e1d041a16575d13b919eaceb99f5a8dec9310724"
+  integrity sha512-sxwgYdawbGVuyYIbda9PgiF3FSf/xcAiX0+YEFM2Yjt0xDddWfyBt6fuFdVdihdD2SLnJ9SRIK2zxUPOuVoNbA==
   dependencies:
     axios "^1.8.2"
     chalk "^5.4.1"
