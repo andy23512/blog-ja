@@ -2,7 +2,7 @@
 title: Master Forge で注音入力の解決策を探る Tangent の取り組み
 description: 本記事では、Tangent が Master Forge 上で注音入力方式を利用する方法を模索する中での進捗を共有しています。
 date: 2026-11-28T04:34:13.729Z
-updated: 2026-11-29T04:48:44.964Z
+updated: 2026-11-29T08:05:37.302Z
 categories: [記事, レイアウト]
 alias:
   - /2026/11/26/master-forge-で注音入力の解決策を探る-tangent-の取り組み/

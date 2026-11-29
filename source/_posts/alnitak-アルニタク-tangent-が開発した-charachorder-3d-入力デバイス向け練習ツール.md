@@ -2,7 +2,7 @@
 title: Alnitak アルニタク - Tangent が開発した CharaChorder 3D 入力デバイス向け練習ツール
 description: 本記事では、Tangent が開発した CharaChorder 3D 入力デバイス向けの非公式練習ツール Alnitak が紹介されています。
 date: 2026-11-28T06:11:58.259Z
-updated: 2026-11-29T04:46:50.895Z
+updated: 2026-11-29T08:05:38.944Z
 categories: [記事, 制作物]
 alias:
   - /2026/11/26/alnitak-アルニタク-tangent-が開発した-charachorder-3d-入力デバイス向け練習ツール/

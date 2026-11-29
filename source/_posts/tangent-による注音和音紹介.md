@@ -2,7 +2,7 @@
 title: Tangent による注音和音紹介
 description: 本記事では、Tangent が注音和音について解説しています。
 date: 2026-11-28T07:48:29.707Z
-updated: 2026-11-29T04:43:49.965Z
+updated: 2026-11-29T08:05:40.563Z
 categories: [記事, 言語]
 alias:
   - /2026/11/26/tangent-による注音和音紹介/

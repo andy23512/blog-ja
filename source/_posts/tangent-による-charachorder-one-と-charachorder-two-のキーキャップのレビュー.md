@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder One と CharaChorder Two のキーキャップのレビュー
 description: Tangent が、CharaChorder One および CharaChorder Two のキーキャップに関するレビューを公開しています。
 date: 2026-11-28T01:59:07.949Z
-updated: 2026-11-28T02:33:57.564Z
+updated: 2026-11-29T08:08:40.398Z
 categories: [記事, 体験]
 alias:
   - /2026/11/26/tangent-による-charachorder-one-と-charachorder-two-のキーキャップのレビュー/

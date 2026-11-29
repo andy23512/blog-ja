@@ -2,7 +2,7 @@
 title: Tangent による Master Forge のレビュー
 description: 本記事では、TangentがMaster Forgeに関するレビューを共有している。
 date: 2026-11-28T02:36:38.290Z
-updated: 2026-11-28T13:53:51.404Z
+updated: 2026-11-29T08:06:07.621Z
 categories: [記事, 体験]
 alias:
   - /2026/11/26/tangent-による-master-forge-のレビュー/

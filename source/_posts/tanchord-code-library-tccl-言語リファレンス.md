@@ -2,7 +2,7 @@
 title: TanChord Code Library (TCCL) 言語リファレンス
 description: これは、TanChord Code エディタでコードライブラリを記述するために使用される言語、「TanChord Code Library (TCCL)」の言語リファレンスです。
 date: 2026-11-28T07:29:38.643Z
-updated: 2026-11-28T07:36:33.154Z
+updated: 2026-11-29T08:06:28.589Z
 categories: [記事, 制作物]
 alias:
   - /2026/11/26/tanchord-code-library-tccl-言語リファレンス/

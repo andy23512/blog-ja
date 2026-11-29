@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder One・CharaChorder Two・Master Forge の対応言語に関する解説
 description: Tangent が、CharaChorder One、CharaChorder Two、および Master Forge が、一般的なキーボードと同様にあらゆる言語に対応できる理由について解説します。OSのレイアウトや言語設定に応じて、同一のキーボードで複数の言語に対応できる仕組みや、QWERTY（米国配列）以外のキーボードレイアウトを使用するための設定方法について説明します。
 date: 2026-11-28T08:23:21.643Z
-updated: 2026-11-28T08:50:41.435Z
+updated: 2026-11-29T08:06:23.618Z
 categories: [記事, 言語]
 alias:
   - /2026/11/26/tangent-による-charachorder-one・charachorder-two・master-forge-の対応言語に関する解説/

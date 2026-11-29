@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder Two のレビュー
 description: Tangentは、CharaChorder One から CharaChorder Two へと移行したのち、CharaChorder Two に関するレビューを共有した。
 date: 2026-11-28T01:50:17.268Z
-updated: 2026-11-28T13:45:57.777Z
+updated: 2026-11-29T08:06:08.976Z
 categories: [記事, 体験]
 alias:
   - /2026/11/26/tangent-による-charachorder-two-のレビュー/

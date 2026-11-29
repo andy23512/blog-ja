@@ -2,7 +2,7 @@
 title: Tangent の CharaChorder Tips 集
 description: Tangent は、自身で得たヒントや、CharaChorder の Discord サーバー、その他の関連ウェブサイトから集めた情報を、このノートにまとめている。
 date: 2026-11-28T11:25:54.915Z
-updated: 2026-11-28T14:56:56.168Z
+updated: 2026-11-29T08:05:56.378Z
 categories: [ノート, リソース]
 alias:
   - /2026/11/26/tangent-の-charachorder-tips-集/

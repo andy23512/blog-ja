@@ -2,7 +2,7 @@
 title: CC Extensions - タイピングサイト上に CharaChorder 入力デバイスのレイアウトを表示する非公式拡張機能
 description: Tangent は、自身が開発した非公式のブラウザ拡張機能群「CC Extensions」を公開しました。これらを使用すると、Keybr、Monkeytype、10FastFingersといったサイト上で、CharaChorder 入力デバイスのレイアウトを表示できるようになります。
 date: 2026-11-28T07:02:49.197Z
-updated: 2026-11-28T09:05:00.601Z
+updated: 2026-11-29T08:06:21.432Z
 categories: [記事, 制作物]
 alias:
   - /2026/11/26/cc-extensions-タイピングサイト上に-charachorder-入力デバイスのレイアウトを表示する非公式拡張機能/

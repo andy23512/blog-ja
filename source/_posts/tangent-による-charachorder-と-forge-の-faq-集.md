@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder と Forge の FAQ 集
 description: Tangentは、管理やコピー＆ペーストが容易になるよう、CharaChorderのDiscordサーバーからFAQとその回答を収集し、このノートにまとめました。
 date: 2026-11-28T11:13:23.674Z
-updated: 2026-11-28T14:52:51.579Z
+updated: 2026-11-29T08:05:57.971Z
 categories: [ノート, リソース]
 alias:
   - /2026/11/26/tangent-による-charachorder-と-forge-の-faq-集/

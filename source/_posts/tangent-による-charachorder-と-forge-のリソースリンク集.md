@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder と Forge のリソースリンク集
 description: 本ノートでは、Tangent が CharaChorder / Forge に関連する有用なリソースへのリンクをいくつかまとめています。
 date: 2026-11-28T10:03:26.575Z
-updated: 2026-11-29T03:52:53.567Z
+updated: 2026-11-29T08:05:50.180Z
 categories: [ノート, リソース]
 alias:
   - /2026/11/26/tangent-による-charachorder-と-forge-のリソースリンク集/

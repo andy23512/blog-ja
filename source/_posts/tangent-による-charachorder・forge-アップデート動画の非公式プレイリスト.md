@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder・Forge アップデート動画の非公式プレイリスト
 description: Tangent は、CharaChorder および Forge のアップデート動画をまとめたプレイリストを作成しました。これは、そのプレイリストに関する注記です。
 date: 2026-11-28T09:53:01.330Z
-updated: 2026-11-28T09:58:26.510Z
+updated: 2026-11-29T08:06:15.570Z
 categories: [ノート, リソース]
 alias:
   - /2026/11/26/tangent-による-charachorder・forge-アップデート動画の非公式プレイリスト/

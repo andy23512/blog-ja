@@ -2,7 +2,7 @@
 title: TanChord Code (TC Code) - CharaChorder デバイス向けの非公式・実験的な和音ライブラリエディタ
 description: 本記事で Tangent は、「TanChord Code（TC Code）」を紹介しています。これは、CharaChorder デバイスの和音ライブラリを、まるでコードエディタでソースコードを編集するかのように編集できる、非公式かつ実験的なエディタです。
 date: 2026-11-28T07:20:46.148Z
-updated: 2026-11-28T14:34:17.213Z
+updated: 2026-11-29T08:06:03.649Z
 categories: [記事, 制作物]
 alias:
   - /2026/11/26/tanchord-code-tc-code-charachorder-デバイス向けの非公式・実験的な和音ライブラリエディタ/

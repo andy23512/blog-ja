@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder One・CharaChorder Two・Master Forge での中国語入力のおすすめ
 description: Tangent が、CharaChorder One、CharaChorder Two、および Master Forge で中国語を入力するためのおすすめを共有しています。
 date: 2026-11-28T08:02:34.243Z
-updated: 2026-11-29T05:02:08.885Z
+updated: 2026-11-29T08:05:25.374Z
 categories: [記事, 言語]
 alias:
   - /2026/11/26/tangent-による-charachorder-one・charachorder-two・master-forge-での中国語入力のおすすめ/

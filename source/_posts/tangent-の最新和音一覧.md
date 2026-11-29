@@ -2,7 +2,7 @@
 title: Tangent の最新和音一覧
 description: Tangentは本記事で、自身の最新の和音リストを公開している。
 date: 2026-11-28T05:24:33.793Z
-updated: 2026-11-29T04:41:47.648Z
+updated: 2026-11-29T08:05:43.637Z
 categories: [記事, 和音]
 alias:
   - /2026/11/26/tangent-の最新和音一覧/

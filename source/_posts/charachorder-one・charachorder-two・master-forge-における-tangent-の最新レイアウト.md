@@ -2,7 +2,7 @@
 title: CharaChorder One・CharaChorder Two・Master Forge における Tangent の最新レイアウト
 description: 本記事では、Tangent が CharaChorder One、CharaChorder Two、および Master Forge における最新のレイアウトについて解説しています。
 date: 2026-11-28T04:58:17.990Z
-updated: 2026-11-28T14:22:17.111Z
+updated: 2026-11-29T08:06:05.739Z
 categories: [記事, レイアウト]
 alias:
   - /2026/11/26/charachorder-one・charachorder-two・master-forge-における-tangent-の最新レイアウト/

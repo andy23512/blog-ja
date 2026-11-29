@@ -2,7 +2,7 @@
 title: Tangent の CharaChorder One・CharaChorder Two・Master Forge 体験記
 description: Tangent が CharaChorder One・CharaChorder Two・Master Forge を使うことについて述べています。
 date: 2026-11-25T10:31:12.890Z
-updated: 2026-11-29T04:42:55.078Z
+updated: 2026-11-29T08:05:41.973Z
 categories: [記事, 体験]
 alias:
   - /2026/11/23/tangent-の-charachorder-one・charachorder-two・master-forge-体験記/

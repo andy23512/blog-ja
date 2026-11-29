@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder 3D 入力デバイスでの英語の文字入力の学習に関するおすすめ
 description: Tangent が、CharaChorder 3D 入力デバイス（CharaChorder One、CharaChorder Two、CCU、およびMaster Forge）における英語の文字入力の習得に関するおすすめを共有しています。
 date: 2026-11-28T08:52:52.664Z
-updated: 2026-11-29T04:49:34.325Z
+updated: 2026-11-29T08:05:35.847Z
 categories: [記事, 言語]
 alias:
   - /2026/11/26/tangent-による-charachorder-3d-入力デバイスでの英語の文字入力の学習に関するおすすめ/

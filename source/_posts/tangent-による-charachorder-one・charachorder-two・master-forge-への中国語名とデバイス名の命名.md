@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder One・CharaChorder Two・Master Forge への中国語名とデバイス名の命名
 description: Tangent は、自身が CharaChorder One、CharaChorder Two、Master Forge に付けた英語名と中国語名について語っています。
 date: 2026-11-28T06:39:00.957Z
-updated: 2026-11-29T04:56:33.708Z
+updated: 2026-11-29T08:05:32.108Z
 categories: [記事, 制作物]
 alias:
   - /2026/11/26/tangent-による-charachorder-one・charachorder-two・master-forge-への中国語名とデバイス名の命名/

@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder One のレビュー
 description: Tangent が、約 2 年間にわたる CharaChorder One の使用経験を踏まえ、その利点や欠点をレビューします。
 date: 2026-11-27T12:54:35.774Z
-updated: 2026-11-29T04:51:16.057Z
+updated: 2026-11-29T08:05:33.786Z
 categories: [記事, 体験]
 alias:
   - /2026/11/25/tangent-による-charachorder-one-のレビュー/

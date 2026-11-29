@@ -2,7 +2,7 @@
 title: CharaChorder One で注音入力を行うための Tangent のレイアウト
 description: 本記事では、Tangent が「CharaChorder One」上で中国語の注音入力方式を使用するために設計したレイアウトを紹介しています。
 date: 2026-11-28T03:32:01.727Z
-updated: 2026-11-29T05:01:16.022Z
+updated: 2026-11-29T08:05:26.993Z
 categories: [記事, レイアウト]
 alias:
   - /2026/11/26/charachorder-one-で注音入力を行うための-tangent-のレイアウト/

@@ -2,7 +2,7 @@
 title: Tangent による Master Forge のバンドル比較ノート
 description: Tangent は、さまざまなフェーズにわたる Master Forge バンドルの内容を収集し、比較します。
 date: 2026-11-28T12:03:08.362Z
-updated: 2026-11-28T12:06:14.530Z
+updated: 2026-11-29T08:06:12.325Z
 categories: [ノート, 比較]
 alias:
   - /2026/11/26/tangent-による-master-forge-のバンドル比較ノート/

@@ -2,7 +2,7 @@
 title: Chara カラ - Tangent が開発した CharaChorder 3D 入力デバイス向けの和音練習ツール
 description: 本記事では、Tangent が開発した CharaChorder 3D 入力デバイス向けの非公式な和音練習ツール「Chara カラ」が紹介されています。
 date: 2026-11-28T07:38:19.533Z
-updated: 2026-11-28T14:36:03.817Z
+updated: 2026-11-29T08:06:01.463Z
 categories: [記事, 制作物]
 alias:
   - /2026/11/26/chara-カラ-tangent-が開発した-charachorder-3d-入力デバイス向けの和音練習ツール/

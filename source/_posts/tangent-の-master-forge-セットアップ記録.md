@@ -2,7 +2,7 @@
 title: Tangent の Master Forge セットアップ記録
 description: Tangent は、自身がどのようにして Master Forge を立ち上げたのかを、このメモに記録している。
 date: 2026-11-28T02:49:48.460Z
-updated: 2026-11-28T03:25:40.952Z
+updated: 2026-11-29T08:08:38.353Z
 categories: [記事, 体験]
 alias:
   - /2026/11/26/tangent-の-master-forge-セットアップ記録/

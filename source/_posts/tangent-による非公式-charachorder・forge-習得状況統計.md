@@ -2,7 +2,7 @@
 title: Tangent による非公式 CharaChorder・Forge 習得状況統計
 description: 本稿は、Tangent が CharaChorder の Discord サーバー内にある「進捗共有（share-your-progress）」チャンネルから収集している、学習の進捗状況（時間の経過に伴うタイピング速度の変化）に関する統計について解説するものです。
 date: 2026-11-28T12:33:22.063Z
-updated: 2026-11-29T04:57:23.236Z
+updated: 2026-11-29T08:05:30.401Z
 categories: [ノート, 統計]
 alias:
   - /2026/11/26/tangent-による非公式-charachorder・forge-習得状況統計/

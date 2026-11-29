@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder 各デバイス・Master Forge・Svalboard の非公式スペック比較ノート
 description: Tangent は、CharaChorder デバイス、Master Forge、および Svalboard のスペックをこの非公式なメモにまとめ、比較できるようにしています。
 date: 2026-11-28T12:07:42.331Z
-updated: 2026-11-28T15:27:52.438Z
+updated: 2026-11-29T09:50:06.831Z
 categories: [ノート, 比較]
 alias:
   - /2026/11/26/tangent-による-charachorder-各デバイス・master-forge・svalboard-の非公式スペック比較ノート/
@@ -28,7 +28,7 @@ hackMDUrl: https://hackmd.io/@andy23512/B1IMVH_yme
 3. CCU と CC2.1 は CC2 と同じ基板を使っているため、スペックの一部は CC2 と同じになるはずです。
 4. ご不明な点があれば、Discord サーバーでさらにスペックを確認することもできます。
 5. `???` は、私が確信を持てない、または情報を見つけられなかったスペックです。役に立つ情報源をご存じでしたら、Discord で私（Tangent Chang、@andy23512）までメッセージをお願いします。
-6. この比較ノートには[ウェブアプリ版](https://andy23512.github.io/device-comparator/)があります。（現在、英語のみ対応しています。）
+6. この比較ノートには[ウェブアプリ版](https://andy23512.github.io/device-comparator/)があります。
 7. 私自身の使用経験に基づく比較をご希望でしたら、レビュー記事をご覧ください。
     - <a href="{% post_path tangent-による-charachorder-one-のレビュー %}">CC1 のレビュー</a>
     - <a href="{% post_path tangent-による-charachorder-two-のレビュー %}">CC2 のレビュー</a>
