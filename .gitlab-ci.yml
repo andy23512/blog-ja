@@ -1,0 +1,18 @@
+image: node:22
+
+pages:
+  cache:
+    paths:
+      - node_modules/
+
+  script:
+    - corepack enable
+    - yarn install --frozen-lockfile
+    - yarn build
+
+  artifacts:
+    paths:
+      - public
+
+  only:
+    - main

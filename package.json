@@ -1,0 +1,61 @@
+{
+  "name": "hexo-site",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "hexo generate",
+    "check:sync": "tsx bin/check-sibling-sync.ts",
+    "clean": "hexo clean",
+    "deploy": "hexo deploy",
+    "og": "tsx bin/generate-og-image.ts",
+    "server": "hexo server -o",
+    "start": "tsx bin/fetch-hackmd-notes.ts && tsx bin/fetch-note-table.ts && tsx bin/generate-posts.ts && hexo server -o"
+  },
+  "hexo": {
+    "version": "7.3.0"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "hexo": "^7.3.0",
+    "hexo-cake-moon-menu": "^2.5.0",
+    "hexo-filter-nofollow": "^2.0.2",
+    "hexo-generator-alias": "^1.0.0",
+    "hexo-generator-archive": "^2.0.0",
+    "hexo-generator-category": "^2.0.0",
+    "hexo-generator-feed": "^4.0.0",
+    "hexo-generator-index": "^4.0.0",
+    "hexo-generator-searchdb": "^1.4.1",
+    "hexo-generator-sitemap": "^3.0.1",
+    "hexo-generator-tag": "^2.0.0",
+    "hexo-optimize": "^3.3.0",
+    "hexo-renderer-ejs": "^2.0.0",
+    "hexo-renderer-marked": "^7.0.1",
+    "hexo-renderer-stylus": "^3.0.1",
+    "hexo-seo-submit": "^1.8.0",
+    "hexo-server": "^3.0.0",
+    "hexo-symbols-count-time": "^0.7.1",
+    "hexo-tag-collapse-spoiler": "^1.0.1",
+    "hexo-theme-landscape": "^1.0.0",
+    "hexo-theme-next": "^8.26.0",
+    "marked-footnote": "^1.4.0",
+    "puppeteer": "25.16.0"
+  },
+  "devDependencies": {
+    "@types/node": "25.2.1",
+    "@types/node-fetch": "^2.6.12",
+    "@typescript-eslint/eslint-plugin": "^8.27.0",
+    "@typescript-eslint/parser": "^8.27.0",
+    "moment": "^2.30.1",
+    "node-fetch": "^3.3.2",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.8.2"
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e",
+  "resolutions": {
+    "hexo-symbols-count-time/hexo-util": "^3.3.0",
+    "**/@typescript-eslint/typescript-estree/minimatch": "^11.0.1",
+    "**/gaxios/uuid": "^11.1.1"
+  }
+}
