@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder デバイスでの英語和音入力学習に関するおすすめ
 description: Tangent が、CharaChorder デバイスで英語和音入力を習得するためのおすすめを共有しています。
 date: 2026-11-28T05:42:21.132Z
-updated: 2026-11-28T14:31:57.572Z
+updated: 2026-11-29T07:36:37.139Z
 categories: [記事, 和音]
 alias:
   - /2026/11/26/tangent-による-charachorder-デバイスでの英語和音入力学習に関するおすすめ/
@@ -19,6 +19,7 @@ otherLanguages:
     path: https://andy23512.github.io/blog-zh-tw/tangent-對學習使用-charachorder-輸入裝置英文和弦輸入的建議/
 hackMDUrl: https://hackmd.io/@andy23512/rJS6YkOkXe
 ---
+
 ## 0. 前提知識
 
 ### 和音入力とは？
@@ -80,7 +81,7 @@ hackMDUrl: https://hackmd.io/@andy23512/rJS6YkOkXe
 
 使用頻度の高い単語の和音をできるだけ早く作ることをお勧めします。そうすれば、良い、短い和音の入力キーを先に使えます。
 
-##### ダイアトニックを優先する
+##### 有調を優先する
 
 覚えやすさの観点から、有調ルールで和音の入力キーを決めてみることをお勧めします。使える和音の入力キーが見つからない場合は、関係のないキーを追加します。つまり、有調ルールと無調ルールを混ぜて使うのです。
 
@@ -101,7 +102,6 @@ hackMDUrl: https://hackmd.io/@andy23512/rJS6YkOkXe
 ### CHARA サイクルとは？
 
 ![ch-a-r-cycle](/blog-ja/images/B1TEAkuJmx.png)
-
 
 CHARA は 4 つのフェーズ、CHoose CHords（和音を選ぶ）、Adapt（適応する）、Realize（実現する）、Accumulate（蓄積する）の頭文字です。
 
@@ -149,4 +149,3 @@ CHARA は 4 つのフェーズ、CHoose CHords（和音を選ぶ）、Adapt（�
 あまり慣れていない和音が見つかるかもしれません。それらをまとめて、重点的にトレーニングしましょう。
 
 目標速度は 60 ChPM（60 WPM 以上）をお勧めします。目標に応じて、さらに高く設定しても構いません。
-
