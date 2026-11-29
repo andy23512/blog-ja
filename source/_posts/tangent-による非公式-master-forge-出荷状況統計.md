@@ -1,6 +1,6 @@
 ---
 title: Tangent による非公式 Master Forge 出荷状況統計
-description: Tangentは、本メモにおいて Master Forge の出荷統計を収集している。
+description: Tangent は、本メモにおいて Master Forge の出荷統計を収集している。
 date: 2026-11-28T12:21:38.441Z
 updated: 2026-11-28T12:27:50.983Z
 categories: [ノート, 統計]

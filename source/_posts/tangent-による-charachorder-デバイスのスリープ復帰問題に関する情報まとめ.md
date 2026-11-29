@@ -1,6 +1,6 @@
 ---
 title: Tangent による CharaChorder デバイスのスリープ復帰問題に関する情報まとめ
-description: 本稿では、CharaChorderデバイスにおけるスリープ復帰に関する問題についての情報をまとめています。
+description: 本稿では、CharaChorder デバイスにおけるスリープ復帰に関する問題についての情報をまとめています。
 date: 2026-11-28T11:56:25.255Z
 updated: 2026-11-28T12:01:31.436Z
 categories: [ノート, リソース]

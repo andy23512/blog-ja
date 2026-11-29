@@ -1,6 +1,6 @@
 ---
 title: Tangent による CharaChorder デバイスでの英語和音入力学習に関するおすすめ
-description: Tangent氏が、CharaChorderデバイスで英語和音入力を習得するためのおすすめを共有しています。
+description: Tangent が、CharaChorder デバイスで英語和音入力を習得するためのおすすめを共有しています。
 date: 2026-11-28T05:42:21.132Z
 updated: 2026-11-28T14:31:57.572Z
 categories: [記事, 和音]

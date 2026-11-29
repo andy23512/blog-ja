@@ -2,7 +2,7 @@
 title: Tangent の最新和音一覧
 description: Tangentは本記事で、自身の最新の和音リストを公開している。
 date: 2026-11-28T05:24:33.793Z
-updated: 2026-11-28T14:29:53.504Z
+updated: 2026-11-29T04:41:47.648Z
 categories: [記事, 和音]
 alias:
   - /2026/11/26/tangent-の最新和音一覧/
@@ -72,7 +72,7 @@ P.S. 3: FSE = フルスタックエンジニア、CS = カスタマーサービ�
 |p+e|px|[`px`](https://developer.mozilla.org/ja/docs/Glossary/CSS_pixel) は CSS でよく使う単位ですが、CC1 のデフォルトの英語レイアウトでは文字入力で打ちにくいです。（`p` は right-thumb_1-north、`x` は right-thumb_2-north にあります）|
 |r+t|return|`return` は、[`JavaScript/TypeScript`](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Statements/return) と [`Python`](https://docs.python.org/ja/3.15/tutorial/controlflow.html#defining-functions) のどちらでもよく使うキーワードです。|
 |u+p|update|「update」は git のコミットメッセージを書くときによく使う単語です。|
-|ㄎ+ㄧ|可以:no_entry_sign:|台湾国語でよく使う単語です。「できる」という意味です。|
-|ㄑ+ㄜ|企鵝:no_entry_sign:|最初に作った台湾国語の和音です。「ペンギン」という意味です。|
+|ㄎ+ㄧ|可以:no_entry_sign:|中国語でよく使う単語です。「できる」という意味です。|
+|ㄑ+ㄜ|企鵝:no_entry_sign:|最初に作った中国語の和音です。「ペンギン」という意味です。|
 |s+h|寿司:no_entry_sign:|最初に作った日本語の和音です。[寿司](https://ja.wikipedia.org/wiki/%E5%AF%BF%E5%8F%B8)です。|
 

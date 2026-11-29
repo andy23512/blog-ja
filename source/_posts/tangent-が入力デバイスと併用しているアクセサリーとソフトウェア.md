@@ -1,6 +1,6 @@
 ---
 title: Tangent が入力デバイスと併用しているアクセサリーとソフトウェア
-description: Tangent氏は、キーボードや CharaChorder デバイスと併用しているアクセサリーやソフトウェアアプリケーションを紹介しています。
+description: Tangent は、キーボードや CharaChorder デバイスと併用しているアクセサリーやソフトウェアアプリケーションを紹介しています。
 date: 2026-11-28T09:12:49.252Z
 updated: 2026-11-28T14:44:21.224Z
 categories: [記事, その他]
