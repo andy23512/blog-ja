@@ -2,7 +2,7 @@
 title: CharaChorder One で注音入力を行うための Tangent のレイアウト
 description: 本記事では、Tangent が「CharaChorder One」上で中国語の注音入力方式を使用するために設計したレイアウトを紹介しています。
 date: 2026-11-28T03:32:01.727Z
-updated: 2026-11-29T08:05:26.993Z
+updated: 2026-12-03T04:53:05.945Z
 categories: [記事, レイアウト]
 alias:
   - /2026/11/26/charachorder-one-で注音入力を行うための-tangent-のレイアウト/
@@ -208,7 +208,7 @@ TC41.V5 における注音パスワード用の OS レイアウトは以下の�
 ![bpmf-reversed-standard-layout](/blog-ja/images/SkHvvADkXe.png)
 
 
-つまり、OS レイアウト上で `7890` の各キーの出力はそれぞれ `1qaz` になります。これは、TC41.V5 の割り当てと、逆の標準注音の割り当てを行った結果です。
+つまり、OS レイアウト上で `7890` の各キーの出力はそれぞれ `1qaz` になります。これは、TC41.V5 の割り当てと、逆の標準注音の割り当てをした結果です。
 
 ![upload_b72eeab34a7f164d74dcf73a19b18b3c](/blog-ja/images/ByoFE7l0p.png)
 

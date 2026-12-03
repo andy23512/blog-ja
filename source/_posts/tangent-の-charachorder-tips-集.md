@@ -2,7 +2,7 @@
 title: Tangent の CharaChorder Tips 集
 description: Tangent は、自身で得たヒントや、CharaChorder の Discord サーバー、その他の関連ウェブサイトから集めた情報を、このノートにまとめている。
 date: 2026-11-28T11:25:54.915Z
-updated: 2026-11-29T08:05:56.378Z
+updated: 2026-12-03T05:13:13.287Z
 categories: [ノート, リソース]
 alias:
   - /2026/11/26/tangent-の-charachorder-tips-集/
@@ -191,7 +191,7 @@ CC の 3D 入力デバイスを、QWERTY-US 以外の OS キーボードレイ�
 
 #### Ambidextrous throwover
 
-一時的に片手だけで操作したい場合（たとえば片方の手が別の作業をしているときなど）は、[Ambidextrous Throwover キー](https://docs.charachorder.com/Glossary.html#term-Ambidextrous-Throwover-aka-Mirror-Mode)を使うと、反対側のキーにアクセスできます。たとえば、デフォルトレイアウトでは `left Ambi key + c` で `d` が出力されます。
+一時的に片手だけで操作したい場合（たとえば片方の手が別の作業をしているときなど）は、[Ambidextrous Throwover キー](https://docs.charachorder.com/Glossary.html#term-Ambidextrous-Throwover-aka-Mirror-Mode)を使うと、反対側のキーにアクセスできます。具体的には、デフォルトレイアウトでは `left Ambi key + c` で `d` が出力されます。
 
 #### 片手用レイアウト
 
