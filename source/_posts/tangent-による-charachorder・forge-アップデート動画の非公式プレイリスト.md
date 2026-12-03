@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder・Forge アップデート動画の非公式プレイリスト
 description: Tangent は、CharaChorder および Forge のアップデート動画をまとめたプレイリストを作成しました。これは、そのプレイリストに関する注記です。
 date: 2026-11-28T09:53:01.330Z
-updated: 2026-11-29T08:06:15.570Z
+updated: 2026-12-03T02:55:33.981Z
 categories: [ノート, リソース]
 alias:
   - /2026/11/26/tangent-による-charachorder・forge-アップデート動画の非公式プレイリスト/
@@ -42,7 +42,7 @@ hackMDUrl: https://hackmd.io/@andy23512/HyHY4QuyQe
     - [Instagram](https://www.instagram.com/p/C6Nu0XyuO24/)
   - Day 85: Day 85 - 3 Questions to tell if CharaChorder is for you
     - [Instagram](https://www.instagram.com/p/C6ORqCILO68/)
-- 以下の公式ローンチ動画には「CharaChorder / Forge アップデート第 xx 週」のような表記はありませんが、Master Forge と CharaChorder Two に関する重要なアップデートだと考えられるため、プレイリストに含めています。
+- 以下の公式ローンチ動画には「CharaChorder / Forge アップデート第 xx 週」のような表記はありません。ただ、Master Forge と CharaChorder Two に関する重要なアップデートだと考えられるため、プレイリストに含めています。
   - [Master Forge: Official Launch Trailer](https://youtu.be/iYjy6l6cdCw?feature=shared&list=PLYmVskSlsNhzuiJBjZW31MKlpnW94Vehn)
   - [The Master Forge: Official Kickstarter Video](https://youtu.be/nW7FGEtWnqE?feature=shared&list=PLYmVskSlsNhzuiJBjZW31MKlpnW94Vehn)
   - [CharaChorder Two - Official Launch Video](https://youtu.be/tYLHPH9uBXU?feature=shared&list=PLYmVskSlsNhzuiJBjZW31MKlpnW94Vehn)

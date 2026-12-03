@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder One・CharaChorder Two・Master Forge の対応言語に関する解説
 description: Tangent が、CharaChorder One、CharaChorder Two、および Master Forge が、一般的なキーボードと同様にあらゆる言語に対応できる理由について解説します。OSのレイアウトや言語設定に応じて、同一のキーボードで複数の言語に対応できる仕組みや、QWERTY（米国配列）以外のキーボードレイアウトを使用するための設定方法について説明します。
 date: 2026-11-28T08:23:21.643Z
-updated: 2026-11-29T08:06:23.618Z
+updated: 2026-12-03T03:23:29.678Z
 categories: [記事, 言語]
 alias:
   - /2026/11/26/tangent-による-charachorder-one・charachorder-two・master-forge-の対応言語に関する解説/
@@ -91,7 +91,7 @@ CC1、CC2、M4G（およびその他の CC デバイス）では、[Device Manag
 
 ## 3. 他の OS レイアウト向けに CC1、CC2、M4G を設定するには？
 
-Web ブラウザの制限により、Device Manager のウェブサイトはブラウザから OS のレイアウト全体を取得できません[^keyboard_api]。そのため、Device Manager のレイアウトや和音の出力に表示される一部のキー（例：シフトレイヤーのキー）は、OS レイアウトが `QWERTY - US` の場合に期待される出力になっています。
+Web ブラウザの制限により、Device Manager のウェブサイトはブラウザから OS のレイアウト全体を取得できません[^keyboard_api]。そのため、Device Manager のレイアウトや和音の出力に表示される一部のキー（例：シフトレイヤーのキー）は、OS レイアウトが `QWERTY - US` のときの期待どおりの出力になっています。
 
 したがって、CC1、CC2、M4G に `QWERTY - US` 以外の OS レイアウトで記号を出力させたい場合は、`QWERTY - US` レイアウト上の対応する記号（同じ位置にあるもの）を、キーまたは和音の出力に設定する必要があります。
 

@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder 3D 入力デバイスでの英語の文字入力の学習に関するおすすめ
 description: Tangent が、CharaChorder 3D 入力デバイス（CharaChorder One、CharaChorder Two、CCU、およびMaster Forge）における英語の文字入力の習得に関するおすすめを共有しています。
 date: 2026-11-28T08:52:52.664Z
-updated: 2026-11-29T08:05:35.847Z
+updated: 2026-12-03T03:06:51.777Z
 categories: [記事, 言語]
 alias:
   - /2026/11/26/tangent-による-charachorder-3d-入力デバイスでの英語の文字入力の学習に関するおすすめ/
@@ -69,7 +69,7 @@ hackMDUrl: https://hackmd.io/@andy23512/S16vUzdkme
   - [Keybr](https://www.keybr.com/ja) ですべての文字が緑色になる
   - [Monkeytype](https://monkeytype.com/) の English セットで 13 WPM に到達する
 
-{% collapsecard "解説" %}標準的なキーボードとは異なり、CharaChorder One、CharaChorder Two、CCU、Master Forge を含む CharaChorder 3D 入力デバイスにはキーのラベルがないため、実用にはブラインドタッチの習得が不可欠です。そのため、まず最初に慣れるべきなのは各キーの位置です。
+{% collapsecard "解説" %}標準的なキーボードとは異なり、CharaChorder 3D 入力デバイスにはキーのラベルがありません。実用にはブラインドタッチの習得が不可欠です。そのため、まず最初に慣れるべきなのは各キーの位置です。
 
 公式のトレーニングアプリケーション（[dot i/o](https://www.iq-eq.io/#/) と [CharaChorder LaunchPad](https://launchpad.charachorder.com/#/)）には、これに対応するティアがあります。視覚的なガイドに従って、すべての文字を練習できます。
 
@@ -77,7 +77,7 @@ dot i/o と CharaChorder LaunchPad にあるデバイスのプレビューは、
 
 また、[Alnitak](https://andy23512.github.io/alnitak/) は、CharaChorder 3D 入力デバイスのデバイスレイアウトを練習するために特別に設計されたツールです。数字、アルファベット、記号を含む文字キーが小さなレッスンに分けられているため、一度に少数のキーに集中して取り組むことができます。さらに、コンボが 20 に達すると視覚的なガイドが薄れて消え、ミスをすると再び表示されます。これにより、単にガイドをなぞるだけにならず、位置を記憶しやすくなります。
 
-[Keybr](https://www.keybr.com/ja) には CharaChorder 3D 入力デバイス向けの視覚的なガイドは組み込まれていませんが、私が開発したブラウザ拡張機能 Keybr CC Extension（[Chrome ウェブストア](https://chromewebstore.google.com/detail/keybr-cc-extension/fdofhfbipdhkkhhdjlfjnjfnkibpbdpg) / [Firefox アドオン](https://addons.mozilla.org/en-US/firefox/addon/keybr-cc-extension/)）を使うと、Keybr にそれを追加できます。Keybr のページ右上の歯車アイコンをクリックすると、レッスンなどの設定にアクセスできます。この段階では、文字の練習には目標速度 15 WPM の「ガイドレッスン」、記号の練習には「ソースコード」レッスン、数字の練習には「数字」レッスンを使うことをおすすめします。
+[Keybr](https://www.keybr.com/ja) には CharaChorder 3D 入力デバイス向けの視覚的なガイドは組み込まれていません。そのため、私が開発したブラウザ拡張機能 Keybr CC Extension（[Chrome ウェブストア](https://chromewebstore.google.com/detail/keybr-cc-extension/fdofhfbipdhkkhhdjlfjnjfnkibpbdpg) / [Firefox アドオン](https://addons.mozilla.org/en-US/firefox/addon/keybr-cc-extension/)）を使うと、Keybr にそれを追加できます。Keybr のページ右上の歯車アイコンをクリックすると、レッスンなどの設定にアクセスできます。この段階では、文字の練習には目標速度 15 WPM の「ガイドレッスン」、記号の練習には「ソースコード」レッスン、数字の練習には「数字」レッスンを使うことをおすすめします。
 
 実際の単語を入力しながらレイアウトに慣れたい場合は、Monkeytype CC Extension（[Chrome ウェブストア](https://chromewebstore.google.com/detail/monkeytype-cc-extension/mhfjhmegecimjbohhdbflkhdfnaadple) / [Firefox アドオン](https://addons.mozilla.org/en-US/firefox/addon/monkeytype-cc-extension/)）を使って [Monkeytype](https://monkeytype.com/) で練習できます。これも Keybr CC Extension と同様に、私が開発したブラウザ拡張機能です。なお、Monkeytype のデフォルトの English セットには、「j」を含む単語が 1 つしかなく、「q」「x」「z」を含む単語は含まれていません。これらの文字を練習するには、別のセットを選ぶか、カスタム単語を使う必要があります。
 {% endcollapsecard %}

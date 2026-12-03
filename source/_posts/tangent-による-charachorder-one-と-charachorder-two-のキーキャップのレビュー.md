@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder One と CharaChorder Two のキーキャップのレビュー
 description: Tangent が、CharaChorder One および CharaChorder Two のキーキャップに関するレビューを公開しています。
 date: 2026-11-28T01:59:07.949Z
-updated: 2026-11-29T08:08:40.398Z
+updated: 2026-12-03T02:59:42.824Z
 categories: [記事, 体験]
 alias:
   - /2026/11/26/tangent-による-charachorder-one-と-charachorder-two-のキーキャップのレビュー/
@@ -21,7 +21,7 @@ hackMDUrl: https://hackmd.io/@andy23512/ryV_r3wymg
 ---
 ## はじめに
 
-キーキャップは、CharaChorder の 3D デバイスを使うときに常に触れる部分であるため、使い心地に大きく影響します。金属製キャップを備えた CharaChorder One（CC1）と、ハイブリッド型（プラスチック＋ゴムバンド）のキャップを備えた CharaChorder Two（CC2）を、夏と冬の両方の気候で使ってきた[^weather]ので、それらのキーキャップについてのレビュー記事を書くことにしました。
+キーキャップは、CharaChorder の 3D デバイスを使うときに常に触れる部分であるため、使い心地に大きく影響します。CC1 は金属製キャップ、CC2 はハイブリッド型（プラスチック＋ゴムバンド）のキャップを備えています。夏と冬の両方の気候で使ってきた[^weather]。そこで、それらのキーキャップについてのレビュー記事を書くことにしました。
 
 なお、私が使っている CC2 は初期バージョン（2024 年 11 月 26 日に購入）であり、それ以降にキーキャップにはいくつかの更新が行われています。以下に挙げる不具合の一部は、すでに修正されている可能性があります。
 

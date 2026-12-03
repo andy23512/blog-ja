@@ -2,7 +2,7 @@
 title: TanChord Code Library (TCCL) 言語リファレンス
 description: これは、TanChord Code エディタでコードライブラリを記述するために使用される言語、「TanChord Code Library (TCCL)」の言語リファレンスです。
 date: 2026-11-28T07:29:38.643Z
-updated: 2026-11-29T08:06:28.589Z
+updated: 2026-12-03T03:13:33.545Z
 categories: [記事, 制作物]
 alias:
   - /2026/11/26/tanchord-code-library-tccl-言語リファレンス/
@@ -23,7 +23,12 @@ hackMDUrl: https://hackmd.io/@andy23512/H1jk7b_1Qg
 
 TanChord Code Library (TCCL) 言語は、[TanChord Code (TC Code)](https://andy23512.github.io/tccode/) エディタで和音ライブラリを記述するための言語です。このリファレンスでは、その構文について説明します。
 
-この言語リファレンスを読む前に、[CharaChorder 公式ドキュメントの和音のページ](https://docs.charachorder.com/Chords.html)を読み、「和音（chord）」「和音の入力キー（chord input）」「和音の出力（chord output）」「和音表記（chord notation）」について理解しておくことをお勧めします。
+この言語リファレンスを読む前に、[CharaChorder 公式ドキュメントの和音のページ](https://docs.charachorder.com/Chords.html)を読み、次の用語について理解しておくことをお勧めします。
+
+- 和音（chord）
+- 和音の入力キー（chord input）
+- 和音の出力（chord output）
+- 和音表記（chord notation）
 
 ## キー表記
 
@@ -88,7 +93,7 @@ i + m + p = important
   :information_source: 動的和音ライブラリの有効化和音は、特殊な種類の複合親和音で、その入力をバックグラウンドで保持するため、有効化した後にその子和音を利用できるようになります。TCCL では、これらを同じ方法で記述します。
 {% endblockquote %}
 
-CharaChorder の公式ドキュメントでは、複合和音において連続する和音の入力キーを区切るためにパイプ記号（`|`）が使われています。たとえば、`w + b + s + t | c + h + a + r = www.charachorder.com` は、w+b+s+t を和音入力した後に c+h+a+r を和音入力すると、「www.charachorder.com」が出力されることを意味します。
+CharaChorder の公式ドキュメントでは、複合和音において連続する和音の入力キーを区切るためにパイプ記号（`|`）が使われています。たとえば、`w + b + s + t | c + h + a + r = www.charachorder.com` は、次の操作を表します。w+b+s+t を和音入力した後に c+h+a+r を和音入力すると、「www.charachorder.com」が出力されます。
 
 複合和音を 1 つだけ記述する場合には、この形式で問題ありません。しかし、和音ライブラリでは、複数の複合和音が同じ祖先和音を共有している場合や、動的和音ライブラリの下に多数の和音がある場合に、多くの冗長な記述が発生します。たとえば、次のようになります。
 
