@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder と Forge の FAQ 集
 description: Tangentは、管理やコピー＆ペーストが容易になるよう、CharaChorderのDiscordサーバーからFAQとその回答を収集し、このノートにまとめました。
 date: 2026-11-28T11:13:23.674Z
-updated: 2026-11-29T08:05:57.971Z
+updated: 2026-12-09T01:19:38.507Z
 categories: [ノート, リソース]
 alias:
   - /2026/11/26/tangent-による-charachorder-と-forge-の-faq-集/
@@ -37,10 +37,6 @@ CC および Forge デバイスは CCOS 上で動作し、現在は 4 つのレ�
 詳しい答え：<a href="{% post_path tangent-による-charachorder-one・charachorder-two・master-forge-の対応言語に関する解説 %}">CC1 と M4G の対応言語についての私の記事</a>をご覧ください。
 
 ## Master Forge
-
-### Master Forge の注文先
-
-[Master Forge](https://www.charachorder.com/collections/forge-collection/products/master-forge-1) または [Master Forge Premium](https://www.charachorder.com/collections/forge-collection/products/master-forge-premium) の製品ページから注文できます。
 
 ### Kickstarter 前・Kickstarter 中・Kickstarter 後でのバンドル内容の違い
 

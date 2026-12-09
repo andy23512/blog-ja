@@ -2,7 +2,7 @@
 title: Tangent による Master Forge のバンドル比較ノート
 description: Tangent は、さまざまなフェーズにわたる Master Forge バンドルの内容を収集し、比較します。
 date: 2026-11-28T12:03:08.362Z
-updated: 2026-11-29T08:06:12.325Z
+updated: 2026-12-09T01:18:33.990Z
 categories: [ノート, 比較]
 alias:
   - /2026/11/26/tangent-による-master-forge-のバンドル比較ノート/
@@ -27,7 +27,7 @@ hackMDUrl: https://hackmd.io/@andy23512/BJVWQBO17g
 2. <div class="check"></div> は、その項目が当該バンドルに確実に含まれていることを意味します。
 3. バンドルの内容について疑問がある場合は、CharaChorder 公式 Discord サーバーでさらに確認できます。
 
-|項目|Pre-KS Preorder|[KS - Basic](https://www.kickstarter.com/projects/charachorder/the-master-forge-a-keyboard-built-for-you/rewards#reward-UmV3YXJkLVVtVjNZWEprTFRFd01URXlNRFV5)|[KS - Premium](https://www.kickstarter.com/projects/charachorder/the-master-forge-a-keyboard-built-for-you/rewards#reward-UmV3YXJkLVVtVjNZWEprTFRFd01ETTVNelEx)|[Post-KS Order - Basic](https://www.charachorder.com/collections/forge-collection/products/master-forge-1)|[Post-KS Order - Premium](https://www.charachorder.com/collections/forge-collection/products/master-forge-premium)|
+|項目|Pre-KS Preorder|[KS - Basic](https://www.kickstarter.com/projects/charachorder/the-master-forge-a-keyboard-built-for-you/rewards#reward-UmV3YXJkLVVtVjNZWEprTFRFd01URXlNRFV5)|[KS - Premium](https://www.kickstarter.com/projects/charachorder/the-master-forge-a-keyboard-built-for-you/rewards#reward-UmV3YXJkLVVtVjNZWEprTFRFd01ETTVNelEx)|Post-KS Order - Basic|Post-KS Order - Premium|
 |-|-|-|-|-|-|
 |Left & Right Digitizers with rubberized keycaps|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|
 |Electrical Bridge Connector|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|
