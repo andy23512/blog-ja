@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder デバイスのスリープ復帰問題に関する情報まとめ
 description: 本稿では、CharaChorder デバイスにおけるスリープ復帰に関する問題についての情報をまとめています。
 date: 2026-11-28T11:56:25.255Z
-updated: 2026-11-29T08:06:14.129Z
+updated: 2026-12-24T09:32:45.328Z
 categories: [ノート, リソース]
 alias:
   - /2026/11/26/tangent-による-charachorder-デバイスのスリープ復帰問題に関する情報まとめ/
@@ -54,14 +54,14 @@ OS のバージョンと CCOS のバージョンの組み合わせによって�
 
 ### Windows
 
-* Windows PC（Windows 10 22H2）と私の CC2（CCOS 3.0.0-gamma.4）
+* Windows PC（Windows 10 22H2）と私の CharaChorder Two (CC2)（CCOS 3.0.0-gamma.4）
   * PC がスリープ中は、CC2 のどのキー入力でも PC を復帰させることができません。
   * PC が復帰した後も CC2 が復帰せず、いったん抜き差しすると再び動作します
 
 ### Mac
 
 * 最新の macOS（26 Tahoe）を搭載した私の Mac Mini では、コンピュータがスリープ中でも、CC2（CCOS 2.1.0）のキー入力で問題なく復帰させられます。
-* 以前、旧バージョンの macOS（25 以前）を搭載していた私の Mac Pro では、CC1 や CC2 のどちらのキー入力でもコンピュータを復帰させることができませんでした。
+* 以前、旧バージョンの macOS（25 以前）を搭載していた私の Mac Pro では、CharaChorder One (CC1) や CC2 のどちらのキー入力でもコンピュータを復帰させることができませんでした。
 * macOS 26 を搭載した私の MacBook Pro は、CCOS の安定版（CCOS 2.1.0）の CC2 では復帰させられませんが、CCOS の gamma 版（CCOS 3.0.0-gamma.4）では復帰させられます。
 * macOS や CCOS をアップグレードするだけでこの問題が解決できると証明するには、まだ十分なサンプルがありません。
 

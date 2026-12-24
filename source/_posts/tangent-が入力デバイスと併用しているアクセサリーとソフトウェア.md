@@ -2,7 +2,7 @@
 title: Tangent が入力デバイスと併用しているアクセサリーとソフトウェア
 description: Tangent は、キーボードや CharaChorder デバイスと併用しているアクセサリーやソフトウェアアプリケーションを紹介しています。
 date: 2026-11-28T09:12:49.252Z
-updated: 2026-11-29T08:05:59.425Z
+updated: 2026-12-24T09:05:11.364Z
 categories: [記事, その他]
 alias:
   - /2026/11/26/tangent-が入力デバイスと併用しているアクセサリーとソフトウェア/
@@ -23,7 +23,7 @@ hackMDUrl: https://hackmd.io/@andy23512/SyYfjG_yXx
 
 ### 手の保護具
 
-<a href="{% post_path tangent-の-charachorder-one・charachorder-two・master-forge-体験記 %}#1-CharaChorder-One-CC1-との出会い">CC1 と CC2 の体験記</a>でも触れたとおり、私は主に長年のタイピングの癖が原因で、人差し指と手首に痛みがありました。この問題を和らげるため、[Copper Compression](https://www.coppercompression.com/) でハーフフィンガーグローブ、リストバンド、指用スプリントを購入しました。これらは痛みの軽減にしっかり役立っています。今でも、これらのグローブを着けたまま CC2 を使うことがあり、手の楽さが倍になったように感じます。
+<a href="{% post_path tangent-の-charachorder-one・charachorder-two・master-forge-体験記 %}#1-CharaChorder-One-CC1-との出会い">CharaChorder One (CC1) と CharaChorder Two (CC2) の体験記</a>でも触れたとおり、私は主に長年のタイピングの癖が原因で、人差し指と手首に痛みがありました。この問題を和らげるため、[Copper Compression](https://www.coppercompression.com/) でハーフフィンガーグローブ、リストバンド、指用スプリントを購入しました。これらは痛みの軽減にしっかり役立っています。今でも、これらのグローブを着けたまま CC2 を使うことがあり、手の楽さが倍になったように感じます。
 
 ### キーボードトレイ
 
@@ -56,7 +56,7 @@ hackMDUrl: https://hackmd.io/@andy23512/SyYfjG_yXx
 
 #### 入力ソース
 
-私の Mac には 4 つの入力ソースがあります。ABC（英語）、注音（Mac 標準）、McBopomofo（CC1、CC2、M4G 向けの自作注音レイアウト入り）、そして日本語です。
+私の Mac には 4 つの入力ソースがあります。ABC（英語）、注音（Mac 標準）、McBopomofo（CC1、CC2、Master Forge (M4G) 向けの自作注音レイアウト入り）、そして日本語です。
 
 特定の入力方式にすばやく切り替えるため、次のショートカットを設定しています。（https://github.com/andy23512/setting-files/blob/7360eae2f7980aa295c99575b98ee1874a448c2b/Shell/init.lua#L224-L263）
 

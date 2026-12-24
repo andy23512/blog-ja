@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder One・CharaChorder Two・Master Forge の対応言語に関する解説
 description: Tangent が、CharaChorder One、CharaChorder Two、および Master Forge が、一般的なキーボードと同様にあらゆる言語に対応できる理由について解説します。OSのレイアウトや言語設定に応じて、同一のキーボードで複数の言語に対応できる仕組みや、QWERTY（米国配列）以外のキーボードレイアウトを使用するための設定方法について説明します。
 date: 2026-11-28T08:23:21.643Z
-updated: 2026-12-03T03:23:29.678Z
+updated: 2026-12-24T09:46:04.857Z
 categories: [記事, 言語]
 alias:
   - /2026/11/26/tangent-による-charachorder-one・charachorder-two・master-forge-の対応言語に関する解説/
@@ -23,7 +23,7 @@ hackMDUrl: https://hackmd.io/@andy23512/BJMYJz_17e
 
 1. 通常のキーボードは、押されたキーの「スキャンコード」を送信し、OS がキーボードレイアウト設定に従ってそれを実際の文字に変換します。これにより、通常のキーボードは OS が対応しているあらゆる入力言語に対応できます。
 
-2. CC1、CC2、M4G も、キー入力の送信方法が通常のキーボードと同じであるため、これらの言語に対応できます。
+2. CharaChorder One (CC1)、CharaChorder Two (CC2)、Master Forge (M4G) も、キー入力の送信方法が通常のキーボードと同じであるため、これらの言語に対応できます。
 
 3. CC1、CC2、M4G に `QWERTY - US` 以外の OS レイアウトで記号を出力させたい場合は、`QWERTY - US` レイアウト上の対応する記号（同じ位置にあるもの）を、キーまたは和音の出力に設定する必要があります。
 
@@ -69,7 +69,7 @@ OS レイアウトを [QWERTZ](https://ja.wikipedia.org/wiki/QWERTZ%E9%85%8D%E5%
 
 ## 2. CC1、CC2、M4G で異なる言語を入力するには？
 
-CC1、CC2、M4G（およびその他の CC デバイス）では、[Device Manager](https://charachorder.io/) を使って、任意のキーや任意の和音の出力に文字やアクションを割り当てることができます。これによって決まるのは、対応するキーや和音が入力されたときに送信される、対応する**スキャンコード**（`QWERTY - US` の OS レイアウトでのもの）だけです。
+CC1、CC2、M4G（およびその他の CharaChorder (CC) デバイス）では、[Device Manager](https://charachorder.io/) を使って、任意のキーや任意の和音の出力に文字やアクションを割り当てることができます。これによって決まるのは、対応するキーや和音が入力されたときに送信される、対応する**スキャンコード**（`QWERTY - US` の OS レイアウトでのもの）だけです。
 
 たとえば、Device Manager を使って CC1、CC2、M4G のスイッチの 4 方向に文字 `1`、`q`、`a`、`z` を割り当てると、通常のキーボードの QWERTY の例と同様に、対応するスキャンコードは `1E`、`14`、`04`、`1D` になります。これ以降の処理は通常のキーボードと同じです。次の GIF は、通常のキーボードと CC1 / CC2 / M4G の処理を並べて比較したものです。
 

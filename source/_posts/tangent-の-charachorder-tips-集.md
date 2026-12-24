@@ -2,7 +2,7 @@
 title: Tangent の CharaChorder Tips 集
 description: Tangent は、自身で得たヒントや、CharaChorder の Discord サーバー、その他の関連ウェブサイトから集めた情報を、このノートにまとめている。
 date: 2026-11-28T11:25:54.915Z
-updated: 2026-12-03T05:13:13.287Z
+updated: 2026-12-24T09:40:28.661Z
 categories: [ノート, リソース]
 alias:
   - /2026/11/26/tangent-の-charachorder-tips-集/
@@ -29,7 +29,7 @@ hackMDUrl: https://hackmd.io/@andy23512/HJsBq4ukXe
 
 <a href="{% post_path tangent-による-charachorder-3d-入力デバイスでの英語の文字入力の学習に関するおすすめ %}#デバイスなしでデバイスレイアウトを記憶する">文字入力の学習に関する私の提案記事</a>の「デバイスなしでデバイスのレイアウトを覚える」セクションをご覧ください。
 
-### CC1/2 での手の置き方
+### CharaChorder One/Two (CC1/2) での手の置き方
 
 CC1 と CC2 における推奨の手の置き方については、[こちらの動画](https://www.youtube.com/watch?v=GXvsBoK55B8&feature=youtu.be)をご参照ください。
 
@@ -107,7 +107,7 @@ CC1 と CC2 における推奨の手の置き方については、[こちらの�
 
 ### 交互スペース
 
-CC の 3D 入力デバイスのデフォルトレイアウトには、スペースキーが 2 つあります。タイピング速度を上げるために、これらを交互に使うユーザーもいます。詳しくは、[この古い Wiki ページの「Tech: Using both space keys」セクション](https://charachorder.notion.site/Typing-Exercises-a5adbdac10024675820be9f6c74a4994#:~:text=Tech%3A%20Using%20both%20space%20keys)を参照してください。
+CharaChorder (CC) の 3D 入力デバイスのデフォルトレイアウトには、スペースキーが 2 つあります。タイピング速度を上げるために、これらを交互に使うユーザーもいます。詳しくは、[この古い Wiki ページの「Tech: Using both space keys」セクション](https://charachorder.notion.site/Typing-Exercises-a5adbdac10024675820be9f6c74a4994#:~:text=Tech%3A%20Using%20both%20space%20keys)を参照してください。
 
 ### 文字の二重入力を防ぐ
 

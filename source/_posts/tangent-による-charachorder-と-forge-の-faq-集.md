@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder と Forge の FAQ 集
 description: Tangentは、管理やコピー＆ペーストが容易になるよう、CharaChorderのDiscordサーバーからFAQとその回答を収集し、このノートにまとめました。
 date: 2026-11-28T11:13:23.674Z
-updated: 2026-12-09T01:19:38.507Z
+updated: 2026-12-24T09:35:33.703Z
 categories: [ノート, リソース]
 alias:
   - /2026/11/26/tangent-による-charachorder-と-forge-の-faq-集/
@@ -21,7 +21,7 @@ hackMDUrl: https://hackmd.io/@andy23512/ryh8v4OJXe
 ---
 注：[CharaChorder 公式ドキュメントのよくある質問](https://docs.charachorder.com/FAQs.html)もご確認いただけます。
 
-## 全デバイス共通（Master Forge と CharaChorder One/Two）
+## 全デバイス共通（Master Forge (M4G) と CharaChorder One/Two (CC1/2)）
 
 ### デフォルトレイアウトの設計
 
@@ -29,7 +29,7 @@ https://docs.charachorder.com/Layout.html#design-of-the-layout
 
 ### レイヤー
 
-CC および Forge デバイスは CCOS 上で動作し、現在は 4 つのレイヤーをサポートしています。（CCOS 3.0.0 以降で、かつデバイスのチップセットが M0 ではない場合。）
+CharaChorder (CC) および Forge デバイスは CCOS 上で動作し、現在は 4 つのレイヤーをサポートしています。（CCOS 3.0.0 以降で、かつデバイスのチップセットが M0 ではない場合。）
 
 ### 対応言語
 

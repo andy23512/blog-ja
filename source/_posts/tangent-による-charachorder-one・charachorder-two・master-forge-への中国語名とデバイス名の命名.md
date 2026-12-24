@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder One・CharaChorder Two・Master Forge への中国語名とデバイス名の命名
 description: Tangent は、自身が CharaChorder One、CharaChorder Two、Master Forge に付けた英語名と中国語名について語っています。
 date: 2026-11-28T06:39:00.957Z
-updated: 2026-11-29T08:05:32.108Z
+updated: 2026-12-24T09:52:47.546Z
 categories: [記事, 制作物]
 alias:
   - /2026/11/26/tangent-による-charachorder-one・charachorder-two・master-forge-への中国語名とデバイス名の命名/
@@ -25,7 +25,7 @@ hackMDUrl: https://hackmd.io/@andy23512/S1pWPedyXl
 
 そこで本記事では、これらの製品と私のデバイスに付けた、英語名と中国語名の両方について説明します。
 
-## CharaChorder One と CharaChorder Two
+## CharaChorder One (CC1) と CharaChorder Two (CC2)
 
 「CharaChorder」の訳には、「流弦」を選びました。
 
@@ -54,7 +54,7 @@ hackMDUrl: https://hackmd.io/@andy23512/S1pWPedyXl
 ![下載](/blog-ja/images/rk5f2LXX1e.png)[^semi_cursive_script]
 
 
-## Master Forge
+## Master Forge (M4G)
 
 Master Forge は「匠鍛」と訳しました。「匠」は「名匠」「職人」を意味します。「鍛」は「鍛造する」「鍛える」を意味します。そう、これは直訳でありながら、すでに中国語として力強い名前です。
 
@@ -92,11 +92,11 @@ Master Forge は「匠鍛」と訳しました。「匠」は「名匠」「職�
 
 ## おまけ 3：CharaChorder Lite、CharaChorder X、CCU の中国語製品名
 
-### CharaChorder Lite
+### CharaChorder Lite (CCL)
 
-「CharaChorder Lite」は「流弦・簡」と訳したいと思います。「簡」は「シンプル」を意味しうる字で、CC Lite の学習曲線が他の CC の 3D 入力デバイスよりも緩やかだからです。
+「CharaChorder Lite」は「流弦・簡」と訳したいと思います。「簡」は「シンプル」を意味しうる字で、CCL の学習曲線が他の CharaChorder の 3D 入力デバイスよりも緩やかだからです。
 
-### CharaChorder X
+### CharaChorder X (CCX)
 
 「CharaChorder X」は、私の訳で「流弦・容」です。「容」は「許容する」を意味しうる字で、CCX がさまざまなキーボードと互換性があるためです。
 
