@@ -2,7 +2,7 @@
 title: Tangent による CharaChorder・Forge アップデート動画の非公式プレイリスト
 description: Tangent は、CharaChorder および Forge のアップデート動画をまとめたプレイリストを作成しました。これは、そのプレイリストに関する注記です。
 date: 2026-11-28T09:53:01.330Z
-updated: 2026-12-03T02:55:33.981Z
+updated: 2026-12-31T00:54:22.743Z
 categories: [ノート, リソース]
 alias:
   - /2026/11/26/tangent-による-charachorder・forge-アップデート動画の非公式プレイリスト/
@@ -206,6 +206,7 @@ hackMDUrl: https://hackmd.io/@andy23512/HyHY4QuyQe
 |W125*|[Our 1st Public Shareholder Meeting!](https://youtu.be/YFofVmLQ6AI?feature=shared&list=PLYmVskSlsNhzuiJBjZW31MKlpnW94Vehn)|2026-07-07 12:05:06||
 | |[Introducing CC BALL -- Now Shipping](https://youtu.be/fGz3eYDmguY?feature=shared&list=PLYmVskSlsNhzuiJBjZW31MKlpnW94Vehn)|2026-11-04 10:00:00||
 | |[Let's Build a Custom Master Forge for Maxart](https://youtu.be/2q_uoSuOYPQ?feature=shared&list=PLYmVskSlsNhzuiJBjZW31MKlpnW94Vehn)|2026-11-13 21:06:24||
+||[I Hired 'Miss Atlanta' to Sing about CAD Modeling](https://youtu.be/6khFPHC4vqU?feature=shared&list=PLYmVskSlsNhzuiJBjZW31MKlpnW94Vehn)|2026-12-30 16:00:03||
 
 [^serial]: 動画のタイトルまたは内容に「Day XX」や「Week XX」といった記載がある場合は、その番号を使用しています。ない場合は、アップロード日時と前後の動画の番号から判断し、末尾に `*` を付けています。`D` は日（Day）、`W` は週（Week）を表します。
 [^timezone]: 北米中部時間（CST/CDT）を使用しています。
